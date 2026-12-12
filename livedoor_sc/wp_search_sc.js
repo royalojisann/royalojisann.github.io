@@ -44,7 +44,8 @@ var teamslist = {
 		        'ユミアのアトリエ':{名前:'ユミアのアトリエ',フォルダ:'Collab_Nations'},
 	        ダンまち:{名前:'ダンまち',フォルダ:'Collab_Nations'},
 	        'デート・ア・ライブ':{名前:'デート・ア・ライブ',フォルダ:'Collab_Nations'},
-	'ニーアオートマータ':{名前:'ニーアオートマータ',フォルダ:'Collab_Nations'},
+	'ニーアオートマタ':{名前:'ニーアオートマタ',フォルダ:'Collab_Nations'},
+	'2.5次元の誘惑':{名前:'2.5次元の誘惑',フォルダ:'Collab_Nations'},
         //:{名前:'',フォルダ:'Collab_Nations'},
         //BILIBILI:{名前:'BILIBILI',フォルダ:'Collab_Nations'},
         その他:{名前:'その他',フォルダ:'Collab_Nations'}
